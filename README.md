@@ -1,6 +1,6 @@
 # Claude Bar
 
-<img src="screenshot.png" width="696" alt="Claude Bar: a floating bar showing a question and Claude's one-line answer, with the model picker and new chat, continue, copy and close icons">
+<img src="screenshot.png" width="696" alt="Claude Bar: asked to make 'send me the report now' polite, it answers 'Could you send me the report when you get a chance? Thanks!' Model picker and new chat, continue, copy and close icons on the right">
 
 A small floating bar for quick Claude answers on macOS. Press **Option+Space**, ask, read the answer in place, press **Esc**. It never sends you to another window. Runs on your own Claude Code login, so there's no API key. See [DESIGN.md](DESIGN.md) for how it works.
 
